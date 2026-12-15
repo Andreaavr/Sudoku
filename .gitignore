@@ -1,0 +1,4 @@
+target/
+*.sudoku
+.idea/
+*.iml
